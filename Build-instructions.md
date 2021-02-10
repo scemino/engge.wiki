@@ -1,5 +1,3 @@
-# Build instructions
-
 ## On Windows
 
 You'll need first to install `vcpkg` and then install the dependencies.
