@@ -13,7 +13,7 @@ vcpkg install sfml:x64-windows freetype:x64-windows glew:x64-windows sdl2:x64-wi
 
 Clones the repo:
 ```shell
-git clone https://github.com/scemino/engge.git
+git clone --recurse-submodules https://github.com/scemino/engge.git
 ```
 
 Then go in the repo and start to configure `cmake`:
@@ -48,7 +48,7 @@ libglm-dev
 
 Clones the repo:
 ```shell
-git clone https://github.com/scemino/engge.git
+git clone --recurse-submodules https://github.com/scemino/engge.git
 ```
 
 Then go in the repo and start to configure `cmake`:
@@ -72,7 +72,7 @@ brew install glew sdl2 glm sfml
 
 Clones the repo:
 ```shell
-git clone https://github.com/scemino/engge.git
+git clone --recurse-submodules https://github.com/scemino/engge.git
 ```
 
 Then go in the repo and start to configure `cmake`:
