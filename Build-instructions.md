@@ -8,7 +8,7 @@ git clone https://github.com/Microsoft/vcpkg.git
 cd vcpkg
 ./bootstrap-vcpkg.sh
 ./vcpkg integrate install
-vcpkg install sfml:x64-windows freetype:x64-windows glew:x64-windows sdl2:x64-windows glm:x64-windows
+vcpkg install freetype:x64-windows glew:x64-windows sdl2:x64-windows sdl2-mixer:x64-windows glm:x64-windows
 ```
 
 Clones the repo:
@@ -37,12 +37,9 @@ sudo apt-get install -y \
 build-essential       \
 gcc-10                \
 g++-10                \
-libsfml-dev           \
-libxmu-dev            \
-libxi-dev             \
-libgl-dev             \
 libglew-dev           \
 libsdl2-dev           \
+libsdl2-mixer-dev     \
 libglm-dev
 ```
 
@@ -67,7 +64,7 @@ cmake --build . --config Release
 
 Install the dependencies:
 ```shell
-brew install glew sdl2 glm sfml
+brew install glew sdl2 sdl2_mixer glm
 ```
 
 Clones the repo:
